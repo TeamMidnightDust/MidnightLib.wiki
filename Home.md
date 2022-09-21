@@ -5,12 +5,14 @@ Use the tabs on the right side to switch between the different pages.
 To use the library in your mods, just edit build.gradle and gradle.properties as seen below:
 ## `build.gradle ` 
 repositories {  
+  [... other repos ...]  
   maven {  
       url = "https://api.modrinth.com/maven"  
   }  
 }  
 
 dependencies {  
+  [... other dependencies ...]  
   modImplementation include "maven.modrinth:midnightlib:${project.midnightlib_version}"  
 }
 ## `gradle.properties`  
