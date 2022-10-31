@@ -1,8 +1,8 @@
 MidnightConfig is a config library that aims to stay compact and single-file, so it can be easily included into mods.
-To use MidnightConfig in your mods you can either include MidnightLib or just the single class that can be found [here](https://github.com/TeamMidnightDust/MidnightLib/blob/architectury/MidnightConfigExample.java).
+To use MidnightConfig in your mods you can either include MidnightLib or just the single class that can be found [here](https://github.com/TeamMidnightDust/MidnightLib/blob/main/src/main/java/eu/midnightdust/lib/config/MidnightConfig.java).
 
 To get started, you must create a public class that extends MidnightConfig. In this class your variables can be stored and accessed.  
-Here you can see the contents of an example config class (also available as a java class [here](https://github.com/TeamMidnightDust/MidnightLib/blob/main/src/main/java/eu/midnightdust/lib/config/MidnightConfigExample.java))
+Here you can see the contents of an example config class (also available as a java class [here](https://github.com/TeamMidnightDust/MidnightLib/blob/architectury/MidnightConfigExample.java))
 
     @Comment public static Comment text1;                       // Comments are rendered like an option without a button and are excluded from the config file
     @Comment(centered = true) public static Comment text2;      // Centered comments are the same as normal ones - just centered!
