@@ -16,4 +16,4 @@ dependencies {
   modImplementation include "maven.modrinth:midnightlib:${project.midnightlib_version}"  
 }
 ## `gradle.properties`  
-midnightlib_version=1.0.0-fabric
+midnightlib_version=1.1.0-fabric
